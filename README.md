@@ -32,56 +32,140 @@ Results-driven Data Analyst with hands-on experience in end-to-end data pipeline
 
 ---
 
-## 🆕 LATEST BUILD: Personal AI Data Analyst Assistant
+## 🗂️ ALL PROJECTS
 
-**[Personal-AI-Data-Analyst](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst)** — my newest and most ambitious project, sitting right at the intersection of Data Analysis and AI Engineering.
+### 📊 Data Analytics & AI
 
-- Built an end-to-end AI-powered analytics tool that converts natural language queries into executable Python code for CSV/Excel/JSON datasets, cutting ad-hoc analysis time significantly
-- Implemented a deterministic prompt-to-code ETL pipeline for summaries, visualizations, and anomaly detection
-- Integrated a local LLM (Ollama) for custom queries with privacy-preserving code generation
-- Deployed an interactive Streamlit dashboard with automated prompt suggestions, real-time visualization output, and downloadable results for non-technical stakeholders
+<table>
+<tr>
+<td width="50%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white) ![OpenPyXL](https://img.shields.io/badge/OpenPyXL-3776AB?style=flat-square)
+### 🤖 [Personal AI Data Analyst](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst)
+Ask questions in plain English and get real pandas analysis back: summaries, charts and anomaly detection on CSV/Excel/JSON, with a private local LLM (Ollama).
 
----
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
 
-## 📊 DATA ANALYSIS PROJECTS
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst">📂 Code</a>
 
-**[Telecom Customer Churn Prediction & Profit Optimization](https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics)**
-Churn analytics pipeline on 7,000+ customer records; improved churn recall by ~20% via class balancing and probability threshold optimization. Power BI dashboard with 10+ KPIs for management reporting.
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+</td>
+<td width="50%" valign="top">
 
-**[Revenue-Focused Customer Upsell Analytics](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics)**
-Business-driven upsell logic for 6,000+ telecom customers using tenure, monthly charges, and usage data; Decision Tree model assigns upsell probability scores with High/Medium/Low priority segmentation.
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+### 📉 [Telecom Churn Prediction](https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics)
+Churn model on 7,000+ customers with ~20% better recall through class balancing and threshold tuning, plus a 10+ KPI Power BI dashboard.
 
-**[SaaS User Analytics & Upsell Strategy](https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy)**
-Advanced SQL (CTEs, window functions, cohort analysis) to compute ARPU, feature adoption, and retention KPIs. K-Means clustering for segmentation and Isolation Forest for anomaly detection.
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-**[Adidas Sales Analysis](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales)**
-Sales analysis dashboard exploring Adidas retail sales trends and performance metrics.
-![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics">📂 Code</a>
 
-**[Air Quality Index USA (1980–2022)](https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa)**
-Historical analysis of US Air Quality Index data spanning over four decades.
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
----
+### 💰 [Customer Upsell Analytics](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics)
+Scores 6,000+ telecom customers for upsell with business rules and a Decision Tree, grouped into High / Medium / Low priority.
 
-## 🔥 MORE PROJECTS
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-**[Flood Destruction Assessment](https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodAssessment)**
-Final Year Project — flood destruction assessment covering Larkana, Sukkur, and Shikarpur, Pakistan.
-![FYP](https://img.shields.io/badge/FYP-6D28D9?style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![C%23](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white) ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white) ![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics">📂 Code</a>
 
-**[Hostel Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-)**
-C++ OOP project for managing hostel reservations, occupancy tracking, and billing.
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+</td>
+<td width="50%" valign="top">
 
-**[Optics Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Optics-Management-System)**
-Web app for managing an optics business — create, edit, and delete optics records. Built on .NET 6.0 with Blazor Server.
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white) ![Blazor](https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white)
+### ☁️ [SaaS User Analytics & Upsell](https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy)
+Advanced SQL (CTEs, window functions, cohorts) for ARPU and retention, K-Means segmentation and Isolation Forest anomaly detection.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy">📂 Code</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 👟 [Adidas Sales Dashboard](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales)
+Power BI dashboard exploring Adidas retail sales trends, regions and product performance.
+
+<img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales">📂 Code</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌫️ [US Air Quality Index (1980–2022)](https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa)
+Four decades of US air quality data, cleaned and analyzed for long-term trends.
+
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa">📂 Code</a>
+
+</td>
+</tr>
+</table>
+
+### 💻 Web & Software
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 [Data Analyst Portfolio](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ABDULLAH-DA-PORTFOLIO)
+My personal portfolio website showcasing projects, skills and experience.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/ABDULLAH-DA-PORTFOLIO">📂 Code</a> · <a href="https://syedabdullah.vercel.app/">🚀 Live site</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🪐 [OrbitCoHost](https://github.com/Syed-Abdullah-Hassan-Zaidi0/OrbitCoHost)
+Website for a co-hosting company, built and deployed on Vercel.
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/OrbitCoHost">📂 Code</a> · <a href="https://orbit-co-host.vercel.app">🚀 Live site</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🌊 [Flood Destruction Assessment](https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodAssessment)
+Final Year Project assessing flood destruction in Larkana, Sukkur and Shikarpur, Pakistan, with map-based visuals.
+
+<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/> <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodAssessment">📂 Code</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 👓 [Optics Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Optics-Management-System)
+Web app to create, edit, search and delete optics records. <i>(archived)</i>
+
+<img src="https://img.shields.io/badge/.NET_6-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 6"/> <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Optics-Management-System">📂 Code</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 [Hostel Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-)
+C++ OOP system for reservations, occupancy tracking and billing.
+
+<img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-">📂 Code</a>
+
+</td>
+<td width="50%"></td>
+</tr>
+</table>
 
 ---
 
@@ -95,11 +179,13 @@ Web app for managing an optics business — create, edit, and delete optics reco
 
 ## 📊 GITHUB STATS
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Syed-Abdullah-Hassan-Zaidi0&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&icon_color=3B82F6&text_color=c9d1d9)](https://github.com/Syed-Abdullah-Hassan-Zaidi0) [![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Syed-Abdullah-Hassan-Zaidi0&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=3B82F6&text_color=c9d1d9)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
+<p align="center">
+  <img src="assets/github-overview.svg" alt="GitHub overview" width="100%"/>
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=Syed-Abdullah-Hassan-Zaidi0&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
-
-[![Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Syed-Abdullah-Hassan-Zaidi0&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=3B82F6&line=22d3ee&point=ffffff&area=true&area_color=1d4ed8)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
+<p align="center">
+  <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0"><img src="https://streak-stats.demolab.com?user=Syed-Abdullah-Hassan-Zaidi0&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6" alt="GitHub Streak"/></a>
+</p>
 
 ---
 
