@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1d4ed8,100:22d3ee&height=190&section=header&text=Syed%20Abdullah%20Hassan%20Zaidi&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Data%20Analyst%20%E2%80%A2%20Aspiring%20AI%20Engineer&descAlignY=56&descSize=16" alt="header" width="100%"/>
+</p>
+
 # Hi there! 👋 I'm Syed Abdullah Hassan Zaidi
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=DM+Mono&size=15&pause=1200&color=3B82F6&center=true&vCenter=true&width=680&lines=Data+Analyst+%7C+Aspiring+AI+Engineer;Python+%C2%B7+SQL+%C2%B7+Power+BI+%C2%B7+LLMs;Turning+raw+data+into+intelligent+systems)](https://git.io/typing-svg)
@@ -14,6 +18,17 @@ Results-driven Data Analyst with hands-on experience in end-to-end data pipeline
 - 💼 Former Associate Data Analyst Intern @ NeoDocto Inc.
 - 📜 Currently pursuing: Microsoft Power BI Data Analyst (PL-300) · Google Advanced Data Analytics Certificate
 - 📍 Based in Islamabad, Pakistan
+
+---
+
+## 📈 ANALYTICS IN MOTION
+
+<p align="center">
+  <img src="assets/analytics-dashboard.svg" alt="Animated analytics dashboard" width="100%"/>
+</p>
+<p align="center">
+  <img src="assets/data-pipeline.svg" alt="Animated data pipeline" width="100%"/>
+</p>
 
 ---
 
@@ -84,13 +99,13 @@ Web app for managing an optics business — create, edit, and delete optics reco
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=Syed-Abdullah-Hassan-Zaidi0&theme=tokyonight&hide_border=true&background=0d1117&ring=3B82F6&fire=3B82F6&currStreakLabel=3B82F6)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
 
+[![Contribution Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=Syed-Abdullah-Hassan-Zaidi0&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=3B82F6&line=22d3ee&point=ffffff&area=true&area_color=1d4ed8)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
+
 ---
 
 ## 🐍 CONTRIBUTION SNAKE
 
 [![github contribution grid snake animation](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Syed-Abdullah-Hassan-Zaidi0/raw/output/github-contribution-grid-snake-dark.svg)](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Syed-Abdullah-Hassan-Zaidi0/raw/output/github-contribution-grid-snake-dark.svg)
-
-*(Requires enabling the snake.yml GitHub Action — see setup notes below)*
 
 ---
 
@@ -123,3 +138,5 @@ Web app for managing an optics business — create, edit, and delete optics reco
 *"Data is the new oil, but insight — and now AI — is the refinery."*
 
 [![Profile views](https://komarev.com/ghpvc/?username=Syed-Abdullah-Hassan-Zaidi0&color=3B82F6&style=flat-square&label=Profile+Views)](https://github.com/Syed-Abdullah-Hassan-Zaidi0)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:1d4ed8,100:0d1117&height=110&section=footer" alt="footer" width="100%"/>
