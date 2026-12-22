@@ -45,7 +45,7 @@ Ask questions in plain English and get real pandas analysis back: summaries, cha
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Personal-AI-Data-Analyst/">🚀 Live app</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst">📂 Code</a>
 
 </td>
 <td width="50%" valign="top">
