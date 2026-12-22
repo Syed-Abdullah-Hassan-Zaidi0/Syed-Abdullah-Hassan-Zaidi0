@@ -63,7 +63,7 @@ Churn model on 7,000+ customers with ~20% better recall through class balancing 
 <td width="50%" valign="top">
 
 ### 💰 [Customer Upsell Analytics](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics)
-Scores 6,000+ telecom customers for upsell with business rules and a Decision Tree, grouped into High / Medium / Low priority.
+Scores 3,400+ current telecom customers for upsell: a logistic regression per add-on finds the best offer for each customer, and SQL and Power BI show who to contact first.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
