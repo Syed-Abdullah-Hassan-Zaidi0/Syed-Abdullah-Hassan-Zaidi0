@@ -40,6 +40,28 @@ Results-driven Data Analyst with hands-on experience in end-to-end data pipeline
 <tr>
 <td width="50%" valign="top">
 
+### 📄 [Ask Your Documents](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-documents)
+RAG app for PDFs in plain Python: every answer shows its document and page. Hybrid search with reranking put the correct page first in 34 of 35 test questions, instead of 24.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-documents/">🚀 Live app</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-documents">📂 Code</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🗄️ [Ask Your Data](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-data)
+Ask a business question in plain English and get an answer, a chart and the SQL behind it. Every AI query is safety-checked before it runs, and accuracy is measured.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-data/">🚀 Live app</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-data">📂 Code</a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🤖 [Personal AI Data Analyst](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst)
 Ask questions in plain English and get real pandas analysis back: summaries, charts and anomaly detection on CSV/Excel/JSON, with a private local LLM (Ollama).
 
