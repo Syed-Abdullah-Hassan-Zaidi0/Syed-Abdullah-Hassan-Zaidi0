@@ -23,8 +23,13 @@ Results-driven Data Analyst with hands-on experience in end-to-end data pipeline
 
 ## 📈 ANALYTICS IN MOTION
 
+Real results from my projects. Click a chart to open the live app or dashboard.
+
 <p align="center">
-  <img src="assets/analytics-dashboard.svg" alt="Animated analytics dashboard" width="100%"/>
+  <a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-documents/"><img src="assets/ask-your-documents.svg" alt="Ask Your Documents: the correct page came first in 34 of 35 test questions with AI reranking, 24 without" width="410"/></a>
+  <a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-data/"><img src="assets/ask-your-data.svg" alt="Ask Your Data: 40 of 40 clear and 14 of 15 vague questions answered correctly" width="410"/></a>
+  <a href="https://syed-abdullah-hassan-zaidi0.github.io/telecom-churn-analytics/"><img src="assets/telecom-churn.svg" alt="Telecom Churn: 43% of month-to-month customers left, 11% on one-year and 3% on two-year contracts" width="410"/></a>
+  <a href="https://syed-abdullah-hassan-zaidi0.github.io/Revenue-Focused-Customer-Upsell-Analytics/"><img src="assets/customer-upsell.svg" alt="Customer Upsell: 1,318 of 7,043 customers are high priority" width="410"/></a>
 </p>
 <p align="center">
   <img src="assets/data-pipeline.svg" alt="Animated data pipeline" width="100%"/>
