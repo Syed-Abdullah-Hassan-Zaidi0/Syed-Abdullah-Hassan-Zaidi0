@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="Main menu of the hostel management program">
+<style>text{font-family:Consolas,'Liberation Mono',Menlo,monospace;font-size:27px;fill:#d7dde5;white-space:pre}.c{animation:b 1.2s steps(1) infinite}@keyframes b{50%{opacity:0}}</style>
+<rect width="900" height="600" fill="#0c0c0c"/><rect width="900" height="52" fill="#2b2f36"/><rect x="20" y="16" width="22" height="20" rx="3" fill="#00599c"/>
+<text x="56" y="35" style="font-size:21px">main.exe</text>
+<g stroke="#aab2bd" stroke-width="2" fill="none"><path d="M752 27h16"/><rect x="800" y="19" width="15" height="15"/><path d="M848 19l15 15M863 19l-15 15"/></g>
+<g text-anchor="middle"><text x="450" y="128">***********************************</text><text x="450" y="166" fill="#fff">*    HOSTEL MANAGEMENT SYSTEM     *</text><text x="450" y="204">***********************************</text><text x="450" y="274">-----MAIN MENU-----</text></g>
+<text x="150" y="330">1. Enter student data.</text><text x="150" y="372">2. Show Hostels with respect to range.</text><text x="150" y="414">3. Show stored data.</text><text x="150" y="456">4. Exit</text>
+<text x="150" y="520">Enter choice: </text><rect class="c" x="366" y="498" width="15" height="27" fill="#d7dde5"/>
+</svg>

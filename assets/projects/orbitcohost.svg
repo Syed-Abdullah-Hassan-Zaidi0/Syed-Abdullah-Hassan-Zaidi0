@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="600" viewBox="0 0 900 600" role="img" aria-label="OrbitCoHost website">
+<style>.f{font-family:'Playfair Display',Georgia,'Times New Roman',serif;font-weight:700}.i{font-family:Inter,'Segoe UI',Helvetica,Arial,sans-serif}</style>
+<rect width="900" height="600" fill="#1b2434"/>
+<g fill="none" stroke="#e7c18a" stroke-opacity=".22" stroke-width="2"><ellipse cx="450" cy="310" rx="520" ry="190" transform="rotate(-14 450 310)"/><ellipse cx="450" cy="310" rx="430" ry="270" transform="rotate(18 450 310)"/></g>
+<circle cx="110" cy="452" r="9" fill="#e7c18a"/><circle cx="806" cy="222" r="6" fill="#e7c18a"/>
+<text x="46" y="62" class="f" font-size="30" fill="#fff">ORBIT <tspan class="i" font-weight="400" font-size="17" letter-spacing="2">co-host</tspan></text>
+<rect x="690" y="32" width="166" height="44" rx="22" fill="#e7c18a"/><text x="773" y="60" class="i" font-size="17" text-anchor="middle" fill="#1b2434">Book a Meeting</text>
+<text class="f" font-size="68" text-anchor="middle" fill="#fff"><tspan x="450" y="262">Elevate Your</tspan><tspan x="450" y="342" fill="#e7c18a">Hosting Experience</tspan></text>
+<text class="i" font-size="22" text-anchor="middle" fill="#fff"><tspan x="450" y="396">Premium, full-service Airbnb management</tspan></text>
+<rect x="242" y="440" width="216" height="54" rx="27" fill="#e7c18a"/><text x="350" y="473" class="i" font-size="18" text-anchor="middle" fill="#1b2434">Book a Consultation</text>
+<rect x="478" y="440" width="180" height="54" rx="27" fill="none" stroke="#fff"/><text x="568" y="473" class="i" font-size="18" text-anchor="middle" fill="#fff">Explore Services</text>
+</svg>
