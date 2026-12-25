@@ -37,7 +37,9 @@ Real results from my projects. Click a chart to open the live app or dashboard.
 
 ---
 
-## 🗂️ ALL PROJECTS
+## 🗂️ PROJECTS
+
+Click a picture to open the project.
 
 ### 📊 Data Analytics & AI
 
@@ -45,8 +47,10 @@ Real results from my projects. Click a chart to open the live app or dashboard.
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-documents/"><img src="assets/projects/ask-your-documents.jpg" alt="Ask Your Documents preview" width="100%"/></a>
+
 ### 📄 [Ask Your Documents](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-documents)
-RAG app for PDFs in plain Python: every answer shows its document and page. Hybrid search with reranking put the correct page first in 34 of 35 test questions, instead of 24.
+Ask a question about a PDF and get a short answer with its page number.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
@@ -55,8 +59,10 @@ RAG app for PDFs in plain Python: every answer shows its document and page. Hybr
 </td>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/ask-your-data/"><img src="assets/projects/ask-your-data.jpg" alt="Ask Your Data preview" width="100%"/></a>
+
 ### 🗄️ [Ask Your Data](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ask-your-data)
-Ask a business question in plain English and get an answer, a chart and the SQL behind it. Every AI query is safety-checked before it runs, and accuracy is measured.
+Ask a business question in plain English and get an answer, a chart and the SQL behind it.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
 
@@ -67,8 +73,10 @@ Ask a business question in plain English and get an answer, a chart and the SQL 
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Personal-AI-Data-Analyst/"><img src="assets/projects/ai-analyst.jpg" alt="Personal AI Data Analyst preview" width="100%"/></a>
+
 ### 🤖 [Personal AI Data Analyst](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Personal-AI-Data-Analyst)
-Ask questions in plain English and get real pandas analysis back: summaries, charts and anomaly detection on CSV/Excel/JSON, with a private local LLM (Ollama).
+Upload a CSV, Excel or JSON file and get summaries, charts and cleaning tips.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
 
@@ -77,56 +85,66 @@ Ask questions in plain English and get real pandas analysis back: summaries, cha
 </td>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/telecom-churn-analytics/"><img src="assets/projects/telecom-dashboard.jpg" alt="Telecom Churn Prediction preview" width="100%"/></a>
+
 ### 📉 [Telecom Churn Prediction](https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics)
-Churn model on 7,000+ customers with ~20% better recall through class balancing and threshold tuning, plus a 10+ KPI Power BI dashboard.
+Shows which telecom customers are likely to leave and which ones are worth contacting.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/telecom-churn-analytics/">🚀 Live dashboard</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/telecom-churn-analytics">📂 Code</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Revenue-Focused-Customer-Upsell-Analytics/"><img src="assets/projects/upsell-dashboard.jpg" alt="Customer Upsell Analytics preview" width="100%"/></a>
+
 ### 💰 [Customer Upsell Analytics](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics)
-Scores 3,400+ current telecom customers for upsell: a logistic regression per add-on finds the best offer for each customer, and SQL and Power BI show who to contact first.
+Finds the best add-on offer for 3,492 telecom customers and shows who to contact first.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Revenue-Focused-Customer-Upsell-Analytics/">🚀 Live dashboard</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Revenue-Focused-Customer-Upsell-Analytics">📂 Code</a>
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/-SaaS-User-Analytics-Upsell-Strategy/"><img src="assets/projects/saas-dashboard.jpg" alt="SaaS User Analytics & Upsell preview" width="100%"/></a>
+
 ### ☁️ [SaaS User Analytics & Upsell](https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy)
-Advanced SQL (CTEs, window functions, cohorts) for ARPU and retention, K-Means segmentation and Isolation Forest anomaly detection.
+Revenue, feature use and user segments for a software product. Uses simulated data.
 
 <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite"/> <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/-SaaS-User-Analytics-Upsell-Strategy/">🚀 Live dashboard</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/-SaaS-User-Analytics-Upsell-Strategy">📂 Code</a>
 
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Adidas-Sales/"><img src="assets/projects/adidas-dashboard.jpg" alt="Adidas Sales Dashboard preview" width="100%"/></a>
+
 ### 👟 [Adidas Sales Dashboard](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales)
-Power BI dashboard exploring Adidas retail sales trends, regions and product performance.
+US sales and profit for 2020 and 2021 by state, product and retailer.
 
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/Adidas-Sales/">🚀 Live dashboard</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Adidas-Sales">📂 Code</a>
 
 </td>
 <td width="50%" valign="top">
 
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/AirQualityIndexUsa/"><img src="assets/projects/aqi-dashboard.jpg" alt="US Air Quality Index (1980–2022) preview" width="100%"/></a>
+
 ### 🌫️ [US Air Quality Index (1980–2022)](https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa)
-Four decades of US air quality data, cleaned and analyzed for long-term trends.
+Four decades of daily US air quality readings by state, season and pollutant.
 
-<img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa">📂 Code</a>
+<a href="https://syed-abdullah-hassan-zaidi0.github.io/AirQualityIndexUsa/">🚀 Live dashboard</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/AirQualityIndexUsa">📂 Code</a>
 
 </td>
 </tr>
@@ -136,61 +154,42 @@ Four decades of US air quality data, cleaned and analyzed for long-term trends.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🌐 [Data Analyst Portfolio](https://github.com/Syed-Abdullah-Hassan-Zaidi0/ABDULLAH-DA-PORTFOLIO)
-My personal portfolio website showcasing projects, skills and experience.
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodScape"><img src="assets/projects/floodscape.jpg" alt="Floodscape preview" width="100%"/></a>
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/SCSS-CC6699?style=flat-square&logo=sass&logoColor=white" alt="SCSS"/> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
+### 🌊 [Floodscape](https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodScape)
+Final year project: satellite maps of flooded land in Larkana, Sukkur and Shikarpur.
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/ABDULLAH-DA-PORTFOLIO">📂 Code</a> · <a href="https://syedabdullah.vercel.app/">🚀 Live site</a>
+<img src="https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET"/> <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor"/> <img src="https://img.shields.io/badge/Leaflet-199900?style=flat-square&logo=leaflet&logoColor=white" alt="Leaflet"/>
+
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodScape">📂 Code</a>
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
+
+<a href="https://orbit-co-host.vercel.app"><img src="assets/projects/orbitcohost.svg" alt="OrbitCoHost preview" width="100%"/></a>
 
 ### 🪐 [OrbitCoHost](https://github.com/Syed-Abdullah-Hassan-Zaidi0/OrbitCoHost)
-Website for a co-hosting company, built and deployed on Vercel.
+Website for an Airbnb co-hosting company.
 
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" alt="CSS3"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" alt="Vercel"/>
 
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/OrbitCoHost">📂 Code</a> · <a href="https://orbit-co-host.vercel.app">🚀 Live site</a>
+<a href="https://orbit-co-host.vercel.app">🚀 Live site</a> · <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/OrbitCoHost">📂 Code</a>
 
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### 🌊 [Flood Destruction Assessment](https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodAssessment)
-Final Year Project assessing flood destruction in Larkana, Sukkur and Shikarpur, Pakistan, with map-based visuals.
-
-<img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white" alt="C#"/> <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor"/> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5"/> <img src="https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white" alt="Google Maps"/>
-
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/FloodAssessment">📂 Code</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 👓 [Optics Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Optics-Management-System)
-Web app to create, edit, search and delete optics records. <i>(archived)</i>
-
-<img src="https://img.shields.io/badge/.NET_6-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt=".NET 6"/> <img src="https://img.shields.io/badge/Blazor-512BD4?style=flat-square&logo=blazor&logoColor=white" alt="Blazor"/>
-
-<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Optics-Management-System">📂 Code</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-"><img src="assets/projects/hostel-management.svg" alt="Hostel Management System preview" width="100%"/></a>
 
 ### 🏠 [Hostel Management System](https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-)
-C++ OOP system for reservations, occupancy tracking and billing.
+C++ program to find a hostel by budget and choose a room.
 
 <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"/>
 
 <a href="https://github.com/Syed-Abdullah-Hassan-Zaidi0/Hostel-Management-System-">📂 Code</a>
 
 </td>
-<td width="50%"></td>
 </tr>
 </table>
 
