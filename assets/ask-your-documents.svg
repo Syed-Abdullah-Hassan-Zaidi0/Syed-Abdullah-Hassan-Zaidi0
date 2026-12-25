@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="250" viewBox="0 0 420 250" role="img" aria-label="Ask Your Documents: the correct page came first in 24 of 35 questions with meaning search, 24 with keywords added, and 34 with AI reranking">
+<style>text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif;fill:#c9d1d9;font-size:13px}
+.t{font-size:17px;font-weight:600;fill:#f0f6fc}.s{fill:#9da7b3}.v{font-weight:600;fill:#f0f6fc}.n{font-size:12px;fill:#9da7b3}.a{font-size:12px;font-weight:600;fill:#79b8ff}
+.x,.y,.d{transform-box:fill-box;animation:x 9s cubic-bezier(.2,.8,.2,1) infinite}.y{transform-origin:50% 100%;animation-name:y}.d{transform-origin:50% 50%;animation-name:d}
+@keyframes x{0%{transform:scaleX(0)}14%,96%{transform:none}100%{transform:scaleX(0)}}
+@keyframes y{0%{transform:scaleY(0)}14%,96%{transform:none}100%{transform:scaleY(0)}}
+@keyframes d{0%{transform:scale(0)}5%,96%{transform:none}100%{transform:scale(0)}}
+@media(prefers-reduced-motion:reduce){.x,.y,.d{animation:none}}</style>
+<rect x=".5" y=".5" width="419" height="249" rx="12" fill="#0d1117" stroke="#30363d"/>
+<text x="20" y="34" class="t">Ask Your Documents</text>
+<text x="20" y="55" class="s">How often search puts the correct page first</text>
+<text x="20" y="101">Meaning search</text><rect class="x" x="142" y="84" width="130.3" height="24" rx="4" fill="#3d4b5f" style="animation-delay:0s"/><text x="281" y="101" class="v">24 of 35</text>
+<text x="20" y="143">+ keywords</text><rect class="x" x="142" y="126" width="130.3" height="24" rx="4" fill="#3d4b5f" style="animation-delay:0.25s"/><text x="281" y="143" class="v">24 of 35</text>
+<text x="20" y="185">+ AI reranking</text><rect class="x" x="142" y="168" width="184.6" height="24" rx="4" fill="#3b82f6" style="animation-delay:0.5s"/><text x="336" y="185" class="v">34 of 35</text>
+<text x="20" y="232" class="n">35 test questions, RAG in plain Python</text>
+<text x="400" y="232" class="a" text-anchor="end">Open live app</text>
+</svg>
